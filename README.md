@@ -94,4 +94,4 @@ python step1_track.py clip.mp4 -o tracked.mp4 -m yolov8m -c 0.25
 
 ## Tech
 
-YOLO (ultralytics) · ByteTrack (supervision) · OpenCV · NumPy
+YOLO (ultralytics) · ByteTrack (supervision) · OpenCV · NumPy# football_analysis
